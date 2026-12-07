@@ -24,6 +24,7 @@ public class MyJsonWebToken extends JsonWebToken implements Serializable {
     private ResponseUser user;
     private Application aplication;
     private String tenantId;
+    private String locale;
     private List<String> permissions;
     public static class Application {
 
@@ -54,7 +55,16 @@ public class MyJsonWebToken extends JsonWebToken implements Serializable {
         private ObjectId aplicationID;
         private String name;
         private String multiSession;
+        private String baseCurrency;
 
+
+        public String getBaseCurrency() {
+            return baseCurrency;
+        }
+
+        public void setBaseCurrency(String baseCurrency) {
+            this.baseCurrency = baseCurrency;
+        }
     }
 
 
@@ -83,6 +93,9 @@ public class MyJsonWebToken extends JsonWebToken implements Serializable {
      * @param aplicationID the aplicationID to set
      */
     public void setAplicationID(ObjectId aplicationID) {
+        if (this.aplication == null) {
+            this.aplication = new Application();
+        }
         this.aplication.aplicationID = aplicationID;
     }
 
@@ -91,6 +104,9 @@ public class MyJsonWebToken extends JsonWebToken implements Serializable {
      * @param name the name to set
      */
     public void setName(String name) {
+        if (this.aplication == null) {
+            this.aplication = new Application();
+        }
         this.aplication.name = name;
     }
 
@@ -107,6 +123,9 @@ public class MyJsonWebToken extends JsonWebToken implements Serializable {
      */
 
     public void setMultiSession(String multiSession) {
+        if (this.aplication == null) {
+            this.aplication = new Application();
+        }
         this.aplication.multiSession = multiSession;
     }
 

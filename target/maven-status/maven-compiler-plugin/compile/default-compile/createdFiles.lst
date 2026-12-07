@@ -16,6 +16,7 @@ pillihuaman\com\pe\lib\common\RespUser$RespUserBuilder.class
 pillihuaman\com\pe\lib\exception\CustomRestExceptionHandlerGeneric$HttpException.class
 pillihuaman\com\pe\lib\common\RespBase$Status.class
 pillihuaman\com\pe\lib\exception\bussiness\ResourceNotFoundException.class
+pillihuaman\com\pe\lib\i18n\LocaleResolver.class
 pillihuaman\com\pe\lib\exception\StatusInactiveEndDateAfterStartDateValidation.class
 pillihuaman\com\pe\lib\exception\CustomRegistrationException.class
 pillihuaman\com\pe\lib\exception\UnprocessableEntityException.class

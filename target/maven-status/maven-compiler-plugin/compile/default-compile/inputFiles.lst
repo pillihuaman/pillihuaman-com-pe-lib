@@ -18,6 +18,7 @@ D:\Config\TestAzure\Back-end\pillihuaman-com-pe-lib\src\main\java\pillihuaman\co
 D:\Config\TestAzure\Back-end\pillihuaman-com-pe-lib\src\main\java\pillihuaman\com\pe\lib\exception\StatusInactiveEndDateAfterStartDateValidation.java
 D:\Config\TestAzure\Back-end\pillihuaman-com-pe-lib\src\main\java\pillihuaman\com\pe\lib\common\RespUser.java
 D:\Config\TestAzure\Back-end\pillihuaman-com-pe-lib\src\main\java\pillihuaman\com\pe\lib\common\MyJsonWebToken.java
+D:\Config\TestAzure\Back-end\pillihuaman-com-pe-lib\src\main\java\pillihuaman\com\pe\lib\i18n\LocaleResolver.java
 D:\Config\TestAzure\Back-end\pillihuaman-com-pe-lib\src\main\java\pillihuaman\com\pe\lib\exception\CreatedException.java
 D:\Config\TestAzure\Back-end\pillihuaman-com-pe-lib\src\main\java\pillihuaman\com\pe\lib\exception\bussiness\BusinessLogicException.java
 D:\Config\TestAzure\Back-end\pillihuaman-com-pe-lib\src\main\java\pillihuaman\com\pe\lib\domain\TenantInterceptor.java

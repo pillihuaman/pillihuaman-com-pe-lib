@@ -13,10 +13,15 @@
         <option value="$PROJECT_DIR$/../pillihuaman-com-pe-basebd/pom.xml" />
         <option value="$PROJECT_DIR$/../pillihuaman-com-pe-support/pom.xml" />
         <option value="$PROJECT_DIR$/../examen-app/Examen-pillihuaman/pom.xml" />
+        <option value="$PROJECT_DIR$/pom.xml" />
+        <option value="$PROJECT_DIR$/../pillihuaman-com-pe-neuroIA/pom.xml" />
+        <option value="$PROJECT_DIR$/../pillihuaman-com-pe-engine/pom.xml" />
+        <option value="$PROJECT_DIR$/../support-app/pom.xml" />
+        <option value="$PROJECT_DIR$/../pillihuaman-com-pe-security/pom.xml" />
       </list>
     </option>
   </component>
-  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" project-jdk-name="17" project-jdk-type="JavaSDK">
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_25" project-jdk-name="17" project-jdk-type="JavaSDK">
     <output url="file://C:/" />
   </component>
 </project>

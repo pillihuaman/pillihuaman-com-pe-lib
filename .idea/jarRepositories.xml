@@ -12,9 +12,19 @@
       <option name="url" value="https://repo.maven.apache.org/maven2" />
     </remote-repository>
     <remote-repository>
+      <option name="id" value="pillihuamanlib-pillihuaman-com-pe-lib" />
+      <option name="name" value="pillihuamanlib-pillihuaman-com-pe-lib" />
+      <option name="url" value="https://pillihuamanlib-653464152705.d.codeartifact.us-east-1.amazonaws.com/maven/pillihuaman-com-pe-lib/" />
+    </remote-repository>
+    <remote-repository>
       <option name="id" value="spring-milestones" />
       <option name="name" value="Spring Milestones" />
       <option name="url" value="https://repo.spring.io/milestone" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="pillihuaman-maven" />
+      <option name="name" value="pillihuaman-maven" />
+      <option name="url" value="artifactregistry://us-central1-maven.pkg.dev/tidal-eon-477002-e8/pillihuaman-maven" />
     </remote-repository>
     <remote-repository>
       <option name="id" value="central" />

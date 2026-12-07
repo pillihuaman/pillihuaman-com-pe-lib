@@ -2,5 +2,9 @@
 <project version="4">
   <component name="VcsDirectoryMappings">
     <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../pillihuaman-com-pe-engine" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../pillihuaman-com-pe-neuroIA" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../pillihuaman-com-pe-security" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../support-app" vcs="Git" />
   </component>
 </project>

@@ -6,7 +6,7 @@ import org.bson.codecs.pojo.annotations.BsonProperty;
 import org.bson.types.ObjectId;
 
 import java.io.Serializable;
-import java.util.Date;
+import java.time.Instant;
 import java.util.List;
 
 @Builder
@@ -20,11 +20,11 @@ public class AuditEntity implements Serializable {
     private ObjectId id;
     private ObjectId codUser;
     private ObjectId codCompany;
-    @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss.SSSXXX")
-    private Date dateRegister;
+    @JsonFormat(shape = JsonFormat.Shape.STRING, pattern = "yyyy-MM-dd'T'HH:mm:ss.SSSXXX", timezone = "UTC")
+    private Instant  dateRegister;
     private ObjectId codUserUpdate;
-    @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss.SSSXXX")
-    private Date dateUpdate;
+    @JsonFormat(shape = JsonFormat.Shape.STRING, pattern = "yyyy-MM-dd'T'HH:mm:ss.SSSXXX", timezone = "UTC")
+    private Instant  dateUpdate;
     private String mail;
     private String mailUpdate;
     private String sourceIpAddress;

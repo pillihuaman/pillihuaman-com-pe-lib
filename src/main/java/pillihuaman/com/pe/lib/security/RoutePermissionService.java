@@ -15,7 +15,7 @@ public class RoutePermissionService {
     @Autowired private RouteDefinitionProvider routeDefinitionProvider;
     private final AntPathMatcher pathMatcher = new AntPathMatcher();
 
-//@Cacheable("routePermissions")
+@Cacheable("routePermissions")
     public List<RoutePermissionMapping> getCachedMappings() {
         return routeDefinitionProvider.getRoutePermissionMappings();
     }
