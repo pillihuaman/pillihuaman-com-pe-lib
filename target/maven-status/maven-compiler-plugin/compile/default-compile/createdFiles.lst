@@ -28,6 +28,7 @@ pillihuaman\com\pe\lib\common\ReqBase.class
 pillihuaman\com\pe\lib\common\AuditEntity$AuditEntityBuilder.class
 pillihuaman\com\pe\lib\common\RespBase$Status$StatusBuilder.class
 pillihuaman\com\pe\lib\security\DynamicRouteSecurityFilter.class
+pillihuaman\com\pe\lib\common\RespBase$Meta.class
 pillihuaman\com\pe\lib\common\RespBase$Status$Error.class
 pillihuaman\com\pe\lib\security\TokenParserImpl.class
 pillihuaman\com\pe\lib\common\ResponseUser$ResponseUserBuilder.class
@@ -46,4 +47,5 @@ pillihuaman\com\pe\lib\domain\AuditLog$AuditLogBuilder.class
 pillihuaman\com\pe\lib\common\ResponseUser.class
 pillihuaman\com\pe\lib\common\RespBase$RespBaseBuilder.class
 pillihuaman\com\pe\lib\exception\bussiness\InsufficientStockException.class
+pillihuaman\com\pe\lib\common\RespBase$Meta$MetaBuilder.class
 pillihuaman\com\pe\lib\security\RoutePermissionMapping.class

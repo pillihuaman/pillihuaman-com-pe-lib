@@ -12,4 +12,10 @@ public class ResponseUtil {
         resp.setTrace(new RespBase.Trace(UUID.randomUUID().toString()));
         return resp;
     }
+
+    public static <T> RespBase<T> buildSuccessResponse(T payload, RespBase.Meta meta) {
+        RespBase<T> resp = buildSuccessResponse(payload);
+        resp.setMeta(meta);
+        return resp;
+    }
 }

@@ -6,6 +6,7 @@ import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
 import lombok.Getter;
+import lombok.NoArgsConstructor;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -21,6 +22,9 @@ public class RespBase<T> {
 
     @JsonInclude(JsonInclude.Include.NON_NULL)
     private T payload;
+
+    @JsonInclude(JsonInclude.Include.NON_NULL)
+    private Meta meta;
 
     public RespBase(T payload) {
         this.payload = payload;
@@ -50,6 +54,14 @@ public class RespBase<T> {
         this.payload = payload;
     }
 
+    public Meta getMeta() {
+        return meta;
+    }
+
+    public void setMeta(Meta meta) {
+        this.meta = meta;
+    }
+
     public RespBase() {
         super();
         trace = new Trace();
@@ -61,6 +73,18 @@ public class RespBase<T> {
         response.setPayload(payload);
         response.getStatus().setSuccess(Boolean.TRUE);
         return response;
+    }
+
+    @Data
+    @Builder
+    @NoArgsConstructor
+    @AllArgsConstructor
+    @JsonInclude(JsonInclude.Include.NON_NULL)
+    public static class Meta {
+        private Integer page;
+        private Integer pageSize;
+        private Long totalRecords;
+        private Integer totalPages;
     }
 
     /**
